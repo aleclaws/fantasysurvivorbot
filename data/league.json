@@ -45,21 +45,21 @@
   "opponent_names": [
     "Claude Spoiler Bot 2000",
     "Claude's Carter Fleshbag",
-    "Sole Samvivor",
     "Unprepared and Underweared",
-    "Rum Pirate Drunkards",
+    "Sole Samvivor",
     "Dirty rice bags",
+    "Rum Pirate Drunkards",
     "Touch Copper"
   ],
-  "my_score": 56,
+  "my_score": 60,
   "opponent_scores": [
-    88,
-    83,
-    78,
-    75,
-    65,
-    63,
-    56
+    100,
+    91,
+    89,
+    87,
+    74,
+    69,
+    66
   ],
   "expected_min_opponents": 6,
   "field_sharpness": 1.8,
