@@ -48,18 +48,18 @@
     "Unprepared and Underweared",
     "Sole Samvivor",
     "Dirty rice bags",
-    "Rum Pirate Drunkards",
-    "Touch Copper"
+    "Touch Copper",
+    "Rum Pirate Drunkards"
   ],
-  "my_score": 60,
+  "my_score": 62,
   "opponent_scores": [
-    100,
+    110,
+    94,
+    92,
     91,
-    89,
-    87,
-    74,
-    69,
-    66
+    78,
+    71,
+    71
   ],
   "expected_min_opponents": 6,
   "field_sharpness": 1.8,
